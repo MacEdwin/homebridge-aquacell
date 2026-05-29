@@ -1,0 +1,10 @@
+export declare const PLUGIN_NAME = "homebridge-aquacell";
+export declare const PLATFORM_NAME = "AquaCell";
+export declare const REGION = "eu-west-1";
+export declare const CLIENT_ID = "64kp67l1jo9toeesan7s1sdpae";
+export declare const USER_POOL_ID = "eu-west-1_noZbcE2Av";
+export declare const IDENTITY_POOL_ID = "eu-west-1:f44120d5-bd20-4461-b282-1ed637861951";
+export declare const API_URL = "https://y7xyrocicl.execute-api.eu-west-1.amazonaws.com/prod/v1/softeners/all";
+export declare const DEFAULT_POLL_INTERVAL = 3600;
+export declare const DEFAULT_LOW_SALT_THRESHOLD = 15;
+//# sourceMappingURL=settings.d.ts.map

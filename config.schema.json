@@ -1,0 +1,51 @@
+{
+  "pluginAlias": "AquaCell",
+  "pluginType": "platform",
+  "singular": true,
+  "header": "Monitor your Culligan AquaCell salt levels in HomeKit. Uses the same cloud API as the Mijn AquaCell app.",
+  "footer": "Data updates in the cloud about once per day. Default poll interval is 3600 seconds.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "title": "Platform Name",
+        "type": "string",
+        "default": "AquaCell",
+        "required": true
+      },
+      "username": {
+        "title": "AquaCell Username",
+        "type": "string",
+        "description": "Your Mijn AquaCell app email address.",
+        "required": true
+      },
+      "password": {
+        "title": "AquaCell Password",
+        "type": "string",
+        "description": "Your Mijn AquaCell app password.",
+        "required": true
+      },
+      "softenerDsn": {
+        "title": "Softener DSN",
+        "type": "string",
+        "description": "Optional. Leave empty to auto-discover. Run the discover script to list devices.",
+        "default": ""
+      },
+      "pollInterval": {
+        "title": "Poll Interval (seconds)",
+        "type": "integer",
+        "default": 3600,
+        "minimum": 300,
+        "maximum": 86400
+      },
+      "lowSaltThreshold": {
+        "title": "Low Salt Threshold (%)",
+        "type": "integer",
+        "default": 15,
+        "minimum": 5,
+        "maximum": 50,
+        "description": "Contact sensors show Gesloten when salt is above this level (Zout OK)."
+      }
+    }
+  }
+}
